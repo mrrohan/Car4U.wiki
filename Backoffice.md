@@ -1,0 +1,1 @@
+Nesta secção serão explicadas as principais funcionalidades dos utilizadores enquanto funcionários.
