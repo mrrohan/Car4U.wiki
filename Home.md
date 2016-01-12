@@ -1,4 +1,4 @@
-![LOGO](http://s2.postimg.org/n0aq7tb09/Car4_Ucar_fw.png)![CAR4U](http://s22.postimg.org/wdn0vlcy9/Car4_Utext_fw.png)  
+![CAR4U](http://s28.postimg.org/iua3alz0d/Car4_ULogo.png)  
 
 Bem vindo à Wiki da página web Car4U!
 
