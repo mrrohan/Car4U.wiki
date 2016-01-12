@@ -1,0 +1,7 @@
+Para aceder, editar ou eliminar a conta, basta seguir os seguintes passos:
+
+* após ter efetuado o Login, poderá aceder aos detalhes da sua conta atráves do link 'Bem-vindo ...' que se encontra no lado direito da navbar
+* aqui, poderá visualizar os detalhes da sua conta; para além disso, poderá confirmar que viaturas segue atualmente, editar a sua password, os dados da sua conta ou eliminá-la por completo
+* se clicar no botão 'Carros seguidos', será redirecionado para uma página onde são listados todos os carros que adicionou à sua lista; aqui, poderá consultar os detalhes de cada um ou então eliminá-los da lista
+* se clicar no botão 'Alterar password', será redirecionado para um página onde pode alterar a sua password; basta introduzir nos campos correspondentes a sua password atual, introduzir a sua nova password e confirmá-la. No final, clique no botão 'Change password' e será redirecionado para os detalhes da sua conta
+* se clicar no botão 'Alterar dados', será redirecionado para um formulário preenchido previamente com os seus dados; para introduzir alguma alteração, basta clicar no campo que pretende alterar e introduzir a nova informação. Para confirmar as suas alterações, clique no botão 'Guardar alterações' e será redirecionado para os detalhes da sua conta
