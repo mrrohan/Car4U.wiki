@@ -1,3 +1,5 @@
+![LOGO](http://s2.postimg.org/n0aq7tb09/Car4_Ucar_fw.png)![CAR4U](http://s22.postimg.org/wdn0vlcy9/Car4_Utext_fw.png)  
+
 Bem vindo à Wiki da página web Car4U!
 
 O website da empresa rent-a-car fictícia “Car4U” pretende disponibilizar diversas opções de aluguer de viaturas (sem motorista), numa plataforma simples e fácil de usar. O cliente tem a possibilidade de escolher uma categoria e reservar uma viatura dessa categoria, escolhendo o dia e local da entrega e respetiva recolha; pode ainda escolher vários extras relativos ao aluguer.
